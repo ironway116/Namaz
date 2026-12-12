@@ -22,35 +22,6 @@
 - **Адаптивная раскладка:** в вертикальной ориентации рисунок сверху, текст снизу; в горизонтальной слева и справа. Главный экран и слайды помещаются в экран без прокрутки.
 - Экран не гаснет во время намаза и омовения (Wake Lock API, если браузер поддерживает).
 
-## Скриншоты
-
-<table>
-  <tr>
-    <td align="center"><img src="screenshots/01-home-day.png" width="200"><br>Главный экран (день)</td>
-    <td align="center"><img src="screenshots/08-home-night.png" width="200"><br>Главный экран (ночь)</td>
-    <td align="center"><img src="screenshots/02-takbir.png" width="200"><br>Такбир</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/03-fatiha-translation.png" width="200"><br>Слова и перевод</td>
-    <td align="center"><img src="screenshots/04-ruku.png" width="200"><br>Поясной поклон</td>
-    <td align="center"><img src="screenshots/05-sujud.png" width="200"><br>Земной поклон</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/06-legs-sitting.png" width="200"><br>Положение ног сидя</td>
-    <td align="center"><img src="screenshots/07-finger-tashahhud.png" width="200"><br>Рука и палец в ташаххуде</td>
-    <td align="center"><img src="screenshots/09-night-sitting.png" width="200"><br>Сидение (ночная тема)</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/10-wudu-face.png" width="200"><br>Омовение: лицо</td>
-    <td align="center"><img src="screenshots/11-wudu-words-translation.png" width="200"><br>Омовение: слова и перевод</td>
-    <td align="center"><img src="screenshots/12-about-prayer.png" width="200"><br>Раздел «О намазе»</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/13-translation-section.png" width="200"><br>Раздел «Перевод»</td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
 
 ## Как запустить
 
